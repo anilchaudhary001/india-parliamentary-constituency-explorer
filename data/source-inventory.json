@@ -1,0 +1,118 @@
+{
+  "retrievalDate": "2027-01-01",
+  "environmentNote": "Requests to the listed Indian government domains failed DNS resolution from the development environment. No source files were downloaded or validated.",
+  "sources": [
+    {
+      "id": "eci-portal",
+      "organization": "Election Commission of India",
+      "title": "Election Commission of India official portal",
+      "originalUrl": "https://www.eci.gov.in/",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "National",
+      "verificationStatus": "unverified",
+      "license": "Not established; verify source-specific terms before redistribution",
+      "retrievedAt": null,
+      "notes": "Authoritative organization portal identified; the site was not reachable for dataset discovery in this environment."
+    },
+    {
+      "id": "eci-delimitation",
+      "organization": "Election Commission of India",
+      "title": "Delimitation",
+      "originalUrl": "https://www.eci.gov.in/delimitation",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "National and state-specific delimitation orders",
+      "verificationStatus": "unverified",
+      "license": "Not established; check each order and map reuse terms",
+      "retrievedAt": null,
+      "notes": "Landing URL supplied for research. Whether it exposes machine-readable boundaries or only orders/maps has not been verified."
+    },
+    {
+      "id": "eci-2024-results",
+      "organization": "Election Commission of India",
+      "title": "General Election to Parliamentary Constituencies: Results, June 2024",
+      "originalUrl": "https://results.eci.gov.in/PcResultGenJune2024/index.htm",
+      "publicationDate": "2024-06",
+      "dataVersion": "2024 General Election results portal",
+      "geographicCoverage": "Parliamentary constituencies contested in the 2024 general election",
+      "verificationStatus": "unverified",
+      "license": "Not established",
+      "retrievedAt": null,
+      "notes": "Direct portal URL could not be retrieved. Election results can help reconcile names/numbers but are not a substitute for the statutory constituency master or boundary GIS."
+    },
+    {
+      "id": "census-of-india",
+      "organization": "Office of the Registrar General & Census Commissioner, India",
+      "title": "Census of India",
+      "originalUrl": "https://censusindia.gov.in/",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "National census tables and census geography; dataset-specific",
+      "verificationStatus": "unverified",
+      "license": "Dataset-specific; verify terms before reuse",
+      "retrievedAt": null,
+      "notes": "Must identify specific census tables, reference year, and any official boundary files. Census geography should not be assumed to match current constituency boundaries."
+    },
+    {
+      "id": "lgdirectory",
+      "organization": "Ministry of Panchayati Raj",
+      "title": "Local Government Directory",
+      "originalUrl": "https://lgdirectory.gov.in/",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "Local-government units and codes; dataset-specific",
+      "verificationStatus": "unverified",
+      "license": "Dataset-specific; verify terms",
+      "retrievedAt": null,
+      "notes": "Potential source for administrative codes and hierarchies; not presumed to provide constituency boundaries or village polygons."
+    },
+    {
+      "id": "datagov",
+      "organization": "National Informatics Centre / Open Government Data Platform India",
+      "title": "Data.gov.in catalog",
+      "originalUrl": "https://www.data.gov.in/",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "Dataset-specific",
+      "verificationStatus": "unverified",
+      "license": "Dataset-specific; check each catalog entry",
+      "retrievedAt": null,
+      "notes": "No specific parliamentary/assembly constituency GIS resource could be confirmed in this environment."
+    },
+    {
+      "id": "egazette",
+      "organization": "Directorate of Printing, Government of India",
+      "title": "e-Gazette of India",
+      "originalUrl": "https://egazette.gov.in/",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "National statutory notifications",
+      "verificationStatus": "unverified",
+      "license": "Gazette documents are official publications; verify reproduction and document terms",
+      "retrievedAt": null,
+      "notes": "Gazette notifications must be linked to the corresponding delimitation order and effective date; PDFs alone do not establish machine-readable GIS boundaries."
+    },
+    {
+      "id": "ceo-portals",
+      "organization": "Chief Electoral Officers of States and Union Territories",
+      "title": "State/UT Chief Electoral Officer portals",
+      "originalUrl": "https://www.eci.gov.in/ (directory entry point; individual portals not verified)",
+      "publicationDate": null,
+      "dataVersion": null,
+      "geographicCoverage": "State/UT-specific",
+      "verificationStatus": "unverified",
+      "license": "Portal- and dataset-specific",
+      "retrievedAt": null,
+      "notes": "Each portal and its master lists, assembly-segment schedules, GIS files, and terms must be cataloged individually."
+    }
+  ],
+  "gaps": [
+    "No official 543-row national constituency master file has been retrieved or reconciled.",
+    "No authoritative national parliamentary constituency GIS file was downloaded or verified.",
+    "Assembly constituency master lists, parliamentary-to-assembly mappings, and boundaries remain unverified.",
+    "District, subdistrict, and village polygon source coverage and vintage remain unverified.",
+    "Historical constituency GIS versions and state-specific effective dates remain unverified.",
+    "Source-specific licenses and redistribution restrictions remain to be established."
+  ]
+}
